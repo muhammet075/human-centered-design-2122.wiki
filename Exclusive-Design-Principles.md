@@ -1,5 +1,3 @@
-## Exclusive Design Principles
-
 ### Study Situation<br/>
 Marie van Driessche is Doof (met een hoofdletter), ze is doof geboren. Tijdens mijn eerste gesprek met haar heb ik de situatie onderzocht. Ze heeft 2 tolken die haar helpen met de communicatie. Als ik tegen Marie praat, kijkt zij naar 1 van haar tolken die alles omzet in gebarentaal. Vervolgens als ze gaat reageren, reageert zij in gebarentaal naar de andere tolk en die vertaalt dan wat Marie zei.<br/>
 
